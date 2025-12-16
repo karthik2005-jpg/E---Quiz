@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questions</title>
+</head>
+<body>
+
+    <nav class="top">
+
+            <p>Welcome to the E-Quiz</p>
+
+        <button id="sub">submit</button> 
+
+    </nav>
+
+   <div class="outer">
+
+
+   </div>
+
+
+    <script src="./home.js"></script>
+
+</body>
+</html>
+
+<style>
+
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .outer{
+        min-height: calc(80px-100vh);
+        background-color: red;
+        row-gap: 20px;
+        padding: 10px;
+        display: flex;
+        justify-content: space-evenly;
+        flex-direction: column;
+        margin-top: 80px;
+    }
+
+    .ques{
+        height: 100px;
+        background-color: white;
+        border: 2px solid black;
+        padding: 20px;
+        gap: 20px;
+        border-radius: 6px;
+    }
+
+    .ques h2{
+        letter-spacing: 1.2px;
+    }
+
+    .ques input{
+        margin-right: 2px;
+        margin-top: 20px;
+    }
+
+    .ques label{
+        margin-right: 20px;
+        margin-top: 20px;
+        letter-spacing: 1.2px;
+    }
+
+    .ques button{
+        padding: 8px;
+        border: none;
+        border-radius: 8px;
+        background-color: blue;
+        font-weight: bold;
+        letter-spacing: 1.4px;
+        position: absolute;
+        right: 0;
+        margin-right: 20px;
+    }
+
+    .top{
+        height: 80px;
+        background-color: black;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        left: 0;    
+    }
+
+    .top button{
+        position: absolute;
+        right: 0;
+        margin-right: 50px;
+        padding: 15px;
+        border: 2px solid white;
+        background-color: red;
+        border-radius: 16px;
+        font-weight: bold;
+        font-size: 17px;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+    }
+
+    .top p{
+        font-weight: bold;
+        font-size: 24px;
+        letter-spacing: 1.8px;
+        color: white;
+        -webkit-text-stroke: 1px red;
+    }
+
+    
+</style>

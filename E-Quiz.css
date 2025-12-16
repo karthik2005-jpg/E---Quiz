@@ -1,0 +1,100 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.outer{
+    height: 100vh;
+    background-color: navy;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.outer .inner {
+    background-color: blue;
+    height: 250px;
+    width: 350px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.outer .inner .btn1,.btn2{
+    padding: 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: red;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1.8px;
+    cursor: pointer;
+    box-shadow: 2px 3px 4px black;
+    outline: none;
+}
+
+.outer .inner .btn1:hover{
+    background-color: orange;
+    border: 2px solid white;
+}
+
+.outer .inner .btn2:hover{
+    background-color: orange;
+    border: 2px solid white;
+}
+
+.outer .inner .user{
+    height: 300px;
+    width: 350px;
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 25px;
+    gap: 20px;
+    border-radius: 12px;
+}
+
+.outer .inner .user input{
+    width: 100%;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    padding: 10px;
+    border: none;
+    border-radius: 12px;
+    outline: none;
+}
+
+.outer .inner .user label{
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 1.6px;
+}
+
+.outer .inner .user .login{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 12px;
+    background-color: red;
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 1.6px;
+}
+
+.outer .inner .user .login:hover{
+    background-color: orange;
+    border: 2px solid black;
+}
+
+.outer .inner .user input:active{
+    border: 2px solid red;
+}
+
+
